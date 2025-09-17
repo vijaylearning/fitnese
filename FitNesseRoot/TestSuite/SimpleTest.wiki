@@ -1,0 +1,11 @@
+!contents -R2 -g -p -f -h
+
+!1 Test Simple Addition
+
+!path src/test/java
+
+!|Script|Calculator|
+|check|add|2 plus 2|4|
+|check|add|3 plus 3|6|
+
+!define TEST_SYSTEM {slim}

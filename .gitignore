@@ -1,0 +1,22 @@
+# FitNesse specific
+FitNesseRoot/ErrorLogs/
+FitNesseRoot/RecentChanges/
+FitNesseRoot/files/
+FitNesseRoot/updateList
+FitNesseRoot/updateDoNotCopyOverList
+*.zip
+
+# Compiled Java classes
+*.class
+
+# IDE specific files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS specific files
+.DS_Store
+Thumbs.db
